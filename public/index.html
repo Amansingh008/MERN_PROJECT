@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Complaint Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Complaint Tracker</h1>
+    <a href="admin.html" class="admin-link">Admin Portal</a>
+  </header>
+
+  <div class="form-card">
+    <h2>Submit Complaint</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <input type="text" id="title" placeholder="Complaint Title">
+    <textarea id="description" placeholder="Describe your issue"></textarea>
+
+    <button onclick="submitComplaint()">Submit Complaint</button>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
